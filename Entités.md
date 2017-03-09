@@ -1,6 +1,4 @@
-# Entités
 Les différentes entités du projet, à modifier ou à confirmer après la réunion avec le client.
-
 ## User
 Un utilisateur qui pourra se connecter à l'application mobile. L'utilisateur est un employé du hôme. 
 ### Caractéristiques
