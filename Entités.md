@@ -2,7 +2,7 @@ Les différentes entités du projet, à modifier ou à confirmer après la réun
 ## User
 Un utilisateur qui pourra se connecter à l'application mobile. L'utilisateur est un employé du hôme. 
 ### Caractéristiques
-| Champ        | Type           | Descritpion  |
+| Champ        | Type           | Description  |
 | ------------- |-------------| -----|
 | Id | Integer  | ID de l'utilisateur |
 | Firstname | Varchar(20)  | Prénom de l'employé |
@@ -18,7 +18,7 @@ Il y a une relation entre **User** et **Group** : Un utilisateur peut avoir plus
 Un groupe représente un secteur d'activités concernant le home. Par exemple : Direction, Soin, Animation, etc.
 
 ### Caractéristiques
-| Champ        | Type           | Descritpion  |
+| Champ        | Type           | Description  |
 | ------------- |-------------| -----|
 | Id | Integer  | ID du groupe |
 | Title | Varchar(20)  | Titre du groupe |
@@ -31,7 +31,7 @@ Il y a une relation entre **Group** et **User** : Un groupe peut avoir plusieurs
 Un résident est une personne (agée) recevant les services du hôme.
 
 ### Caractéristiques
-| Champ        | Type           | Descritpion  |
+| Champ        | Type           | Description  |
 | ------------- |-------------| -----|
 | Id | Integer  | ID du résident |
 | Firstname | Varchar(20)  | Prénom du résident |
@@ -46,15 +46,22 @@ Un résident est une personne (agée) recevant les services du hôme.
 | ContactPhone | Varchar(20)  | Numéro de téléphone de la personne à contacter |
 
 ### Relations
+Il y a une relation entre **Resident** et **Room** : Un résident à une chambre à lui.
 
 ## Room
-
+Une salle qui appartient soit à un résident soit qui est commune. 
 ### Caractéristiques
+| Champ        | Type           | Description  |
+| ------------- |-------------| -----|
+| Id | Integer  | ID de la salle |
+| Title | Varchar(20)  | Titre de la salle |
+| Number | Integer | Numéro de la salle |
+| Floor | Integer  | Étage de la salle |
 
 ### Relations
 
 ## Message
-
+Un message est une information plus ou moins imprtante contenant différentes informations. Ces messages s'envoient entre les employés.
 ### Caractéristiques
 
 ### Relations
