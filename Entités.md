@@ -68,6 +68,7 @@ Un message est une information plus ou moins imprtante contenant différentes in
 
 ## MessageType
 
+
 ### Caractéristiques
 
 ### Relations
