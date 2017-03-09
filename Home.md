@@ -1,1 +1,1 @@
-Welcome to the Ruschli wiki!
+Les différentes informations concernant ce projet se trouvent dans les différentes pages du wiki.
