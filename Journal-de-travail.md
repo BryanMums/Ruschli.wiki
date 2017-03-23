@@ -1,3 +1,10 @@
+## 16.03.2017
+| Heures        | Travail           | Commentaire  |
+| ------------- |-------------| -----|
+| 08:30 - 10:00      | Réunion avec le home du Ruschli. | Satisfaits des fonctionnalités et des mockups. Plus d'informations [ici](https://github.com/BryanMums/Ruschli/wiki/R%C3%A9unions-client) |
+| 10:00 - 11:00      | Trajet entre le home du Ruschli et l'ISIC à St-Imier | Train de 10h20 |
+| 11:00 - 11:45      | Rédaction d'un compte-rendu de la réunion |
+
 ## 09.03.2017
 | Heures        | Travail           | Commentaire  |
 | ------------- |-------------| -----|
@@ -5,7 +12,7 @@
 | 09:10 - 09:40      | Création de 2 "projects" dans GitHub : Conception et Développement. Remplissage de celui de conception avec les tâches à réaliser lors de la phase de conception. | - |
 | 09:10 - 11:00      | Réalisation d'un schéma de BDD avec les entités présentes pour le moment. | Il sera à modifier par la suite ou à confirmer après la réunion. |
 
-**Maintenant que les documents sont prêts, prendre rendez-vous pour la semaine prochaine avec le client.**
+**Maintenant que les documents sont prêts, prendre rendez-vous pour la semaine prochaine avec le client. --> Le rendez-vous a été pris pour le jeudi 16 mars à 9h00.**
 
 ## 02.03.2017
 | Heures        | Travail           | Commentaire  |
