@@ -1,6 +1,14 @@
 ## 16.03.2017
 | Heures        | Travail           | Commentaire  |
 | ------------- |-------------| -----|
+| 08:30 - 10:30      | Réalisation de la planification | Méthodologie plutôt agile, planification avec les milestones seulement |
+| 10:30 - 11:10      | Changement au niveau des projets sur Github, par rapport à la planification. | Je suis passé de 2 projets : Conception & Développement à 5 projets : Conception, API, Administration Web, Application Web & Application mMbile  |
+| 11:10 - 11:45      | Réunion et continuation du tutoriel d'Angular 2 |
+
+
+## 16.03.2017
+| Heures        | Travail           | Commentaire  |
+| ------------- |-------------| -----|
 | 08:30 - 10:00      | Réunion avec le home du Ruschli. | Satisfaits des fonctionnalités et des mockups. Plus d'informations [ici](https://github.com/BryanMums/Ruschli/wiki/R%C3%A9unions-client) |
 | 10:00 - 11:00      | Trajet entre le home du Ruschli et l'ISIC à St-Imier | Train de 10h20 |
 | 11:00 - 11:45      | Rédaction d'un compte-rendu de la réunion |
