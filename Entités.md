@@ -60,15 +60,42 @@ Une salle qui appartient soit à un résident soit qui est commune.
 
 ### Relations
 
-## Message
-Un message est une information plus ou moins imprtante contenant différentes informations. Ces messages s'envoient entre les employés.
+## Task
+Une tâche est une information concernant le travail que doit fournir les employés. Cette tâche peut être à titre informative ou une tâche à réaliser. Elle peut être unique dans le temps ou être périodique. C'est l'élément central du projet.
+### Caractéristiques
+| Champ        | Type           | Description  |
+| ------------- |-------------| -----|
+| Id | Integer  | ID de la tâche |
+| IdTypeTask | Integer  | ID du type de tâche |
+| Title | Varchar(40) | Titre de la tâche |
+| Descritpion | Text | Description de la tâche |
+| Resident | ManyToMany(resident) | Les résidents liés à la tâche |
+| Room | ManyToMany(room) | Les salles liées à la tâche |
+| Receiver | ManyToMany(user) | A qui la tâche est destinée |
+| CopyReceiver | ManyToMany(user)  | Qui a le droit de voir la tâche mais ne peut rien faire dessus |
+| Sender | Integer | Utilisateur qui a créé la tâche |
+| Create_date | Date | Date de création de la tâche |
+| Update_date | Date | Date d'édition de la tâche |
+| NeedTaker | Integer | 0 ou 1 : Besoin d'une personne qui s'en occupe |
+
+### Relations
+
+## TaskeDate
+
+
 ### Caractéristiques
 
 ### Relations
 
-## MessageType
-
+## TaskType
 
 ### Caractéristiques
 
 ### Relations
+
+## Comment
+
+### Caractéristiques
+
+### Relations
+
