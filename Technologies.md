@@ -4,9 +4,9 @@ Un petit récapitulatif des différentes technologies qui vont être utilisées 
 
 ## Django-Rest-Framework
 
-## Angular2
+## Angular2 ou React
 
-## Ionic2
+## Ionic2 ou React Native
 
 ## Postgres
 
