@@ -139,8 +139,6 @@ Une type de tâche a plusieurs relations :
 
 ## Comment
 Un commentaire d'un employé concernant une tâche à une date précise donc à une Taskdate
-| default_description | Text | Description par défaut |
-| change_description | Boolean | Peut-il changer le titre ? |
 
 ### Caractéristiques
 | Champ        | Type           | Description  |
